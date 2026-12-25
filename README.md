@@ -1,8 +1,8 @@
 <div align="center">
 
-# SOC Triage Console
+# Alert Triage Console
 
-**An interactive, browser-based SOC console: triage simulated events, record a verdict, and compare it with the verdict from the original investigation**
+**An interactive browser tool for practising triage: read a simulated alert, decide whether to escalate, monitor or close it, and compare your call with the original investigation**
 
 ![HTML](https://img.shields.io/badge/HTML-JavaScript-E34F26?style=for-the-badge&logo=javascript&logoColor=white)
 ![Style](https://img.shields.io/badge/Style-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -26,7 +26,7 @@ The events come from investigations elsewhere in my portfolio, including the [SO
 
 ## Try It
 
-▶️ **[Open it on my portfolio](https://ugartificalg8djpg.github.io/)** (SOC Triage Console button), or download [`index.html`](./index.html) and open it in any browser. It's a single file with no build step.
+▶️ **[Open it on my portfolio](https://ugartificalg8djpg.github.io/)** (Alert Triage Console button), or download [`index.html`](./index.html) and open it in any browser. It's a single file with no build step.
 
 ---
 
@@ -35,6 +35,12 @@ The events come from investigations elsewhere in my portfolio, including the [SO
 - One self-contained `index.html`: markup, styles and script in a single file
 - Tailwind CSS via CDN, with colours defined as CSS custom properties
 - Vanilla JavaScript: a small query parser for the search bar, a scoring model for verdicts, and a timed generator for the log stream
+
+---
+
+## How This Relates to IT Support
+
+Every queue comes down to the same decision: what needs escalating now, what to keep an eye on and what can be closed. This tool practises that call and explains the reasoning behind each answer.
 
 ---
 
